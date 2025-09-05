@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+
+
+  <link rel="stylesheet" href="./css/bootstrap.min.css">
+  <link rel="stylesheet" href="./css/style.css">
+
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+
+
+  <!-- minha nav Bar -->
+        <div class="navbar">
+          <a style="color: white;">Projeto 1 - Site Pessoal</a>
+          <a href="#quemEuSou">Quem eu sou ?</a>
+          <a href="#oqueEuFaco">O que eu faço ?</a>
+          <a href="#hobbies">Meus Hobbies</a>
+          <a href="javascript:void(0);" class="icon" onclick="myFunction()">&#9776;</a>
+      </div>
+  <script>
+    function myFunction() {
+      var x = document.getElementsByClassName("navbar")[0];
+      if (x.className === "navbar") {
+        x.className += " responsive";
+      } else {
+        x.className = "navbar";
+      }
+    }
+  </script>
+
+  <!-- minha nav bar acaba aqui -->
+
+  <!-- Modal -->
+  <div class="modal fade" id="meuModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel"
+    aria-hidden="true">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="exampleModalLabel">Título do Modal</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Fechar">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <div class="modal-body">
+          <p>Meu nome completo é Rafael de Carvalho Oss-Emer, e acho que estamos aprendendo mais em Dev.Web2 do que
+            Dev.Web1 </p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-dismiss="modal">Fechar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</head>
+<body>
+  <div class="quemSou" id="quemEuSou">
+    <h1 id="H1">Quem sou eu??</h1>
+    <br>
+    <p> eu sou uma pessoa com 1,80 de altura, que gosta de programar, jogar video game, jogos de carta<br> e de ir para
+      academia.</p>
+  </div>
+  <div class="EuFaco" id="oqueEuFaco">
+    <h1> O que eu faço ??</h1>
+    <br>
+    <p id="p1">
+      Eu sou um estudante do ensino médio, e faço um tecnico em desenvolvimento de sisstemas a tarde.<br>
+      Além disso todos os faço academia, e faço curso de inglês, "How is it going??".<br>
+      Ajudo meu pai quando tenho tempo livre, ele é adestrador de cães, gosto sempre de estar junto,<br>
+      aprendo bastante com ele.
+    </p>
+    <button type="button" class="btn btn-success" data-toggle="modal" data-target="#meuModal">
+      Mais sobre mim
+    </button>
+  </div>
+  <h1 class="h1Hobbies" id="hobbies">Meus Hobbies</h1>
+  <div class="card-group">
+    <div class="card">
+      <img src="img\pastorBelga.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Cães</h5>
+        <p class="card-text"> Um dos meus hobbies que mais gosto de fazer é treinar cães basicamente,<br>
+          meu pai é adestrador de cães, e como ele precisava de um figurante, ou seja,<br>
+          uma pessoa pra levar mordida, e pra ajudar, ele começou a me ensinar sobre o assunto.<br>
+          No inicio foi bom pois ambos os cães estavam aprendendo, no inicio do adestramento,<br>
+          então as mordidas não eram tão brutais,<br>
+          porém conforme o tempo passou, eles começaram a ficar maiores, mais fortes, mais rápidos,<br>
+          e mais espertos tambem, então assim como eles <br>
+          tive que me aprimorar. Continuo ajudando meu pai pois acabo aprendendo cada vez mais <br>
+          sobre o assunto, e acabo conhecendo bastante gente nova, que tem ainda mais conhecimento <br>
+          e experiencia no assunto. </p>
+      </div>
+    </div>
+    <div class="card" id="#hobbies">
+      <img src="img/squad6.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Filmes</h5>
+        <p class="card-text"> Filmes acredito que seja algo que todo mundo goste, eu tenho preferencia por filmes de
+          ação.<br>
+          Meu pai me mostrou o filme do Rambo, do Exterminador do futuro, Matrix, entre outros.<br>
+          Depois disso começei a ver muitos filmes e de diversos tipos, como Titanic, À esperá de um milagre, Zohan,
+          Gente grande, enfim diversos tipos de filmes.<br>
+          Durante muito tempo meus filmes fazvoritos foram da Marvel e DC, ultimo filme que assisti da marvel foi Flash,
+          que não foi bom.<br>
+          O filme do Matrix me fez interresar-se por programação. </p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="img/r6.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Jogos de Vídeo Game</h5>
+        <p class="card-text"> Jogos sempre fizeram parte da minha vida, des de que eu era pequeno até os dias
+          atuais.<br>
+          Primeiro video game que tive foi um playstation 2, com muitos jogos que comprava no camelo de 3 por 10
+          reais,<br>
+          tive alguns jogos originais, porém a grande maioria era pirata, as vezes jogava na casa de amigos jogos
+          diferentes.<br>
+          Depois tive meu primeiro contato com Call of Duty, o famoso Black Ops 3, joguei ele no playstation 3 do meu
+          padrinho.<br>
+          Gostava de jogar jogos de luta, street figther, GTA San Andreas, e Tomb Raider.Hoje em dia ainda jogo de vez
+          em quando, mas é raro.<br>
+          Agora ta sendo mais jogos online, como o Call of Duty Warzone. </p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="fundo-links">
+
+      <a href="https://github.com/rafael-oss-emer" target="_blank" class="icon-social git" data-toggle="tooltip"
+        data-placement="top" title="Siga"></a>
+
+      <a href="https://www.facebook.com/rafael.dec.ossemer?mibextid=ZbWKwL" target="_blank" class="icon-social facebook"
+        data-toggle="tooltip" data-placement="top" title="Siga"></a>
+
+      <a href="https://instagram.com/rafael.co_29?igshid=OGQ5ZDc2ODk2ZA==" target="_blank" class="icon-social instagram"
+        data-toggle="tooltip" data-placement="top" title="Siga"></a>
+    </div>
+
+
+    </div>
+
+  </footer>
+
+
+</body>
+</html>

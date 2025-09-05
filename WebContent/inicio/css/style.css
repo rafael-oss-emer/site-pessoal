@@ -1,0 +1,143 @@
+.EuFaco {
+  background-color: lightseagreen;
+  font-style: initial;
+  padding: 10px;
+  text-align: center;
+}
+
+.quemSou {
+  text-align: center;
+  background-color: gray;
+  font-size: medium;
+  padding: 10px;
+
+}
+
+#H1 {
+  color: white;
+}
+
+
+#p1 {
+  color: white;
+  font-family: Verdana;
+}
+#pj1{
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+}
+
+.h1Hobbies {
+  font-family: fantasy;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  background-color: darkslategray;
+
+}
+
+
+footer {
+  background-color: #222222;
+  padding: 20px;
+  color: white;
+}
+
+.fundo-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 15px auto;
+}
+
+.icon-social {
+  height: 40px;
+  width: 40px;
+  display: block;
+  background-size: contain;
+  margin: 5px 15px;
+}
+
+.icon-social.facebook {
+  background-image: url("../img/facebook.jpg");
+
+}
+
+.icon-social.instagram {
+  background-image: url("../img/instagram.jpg");
+}
+
+.icon-social.git {
+  background-image: url("../img/git.jpg");
+}
+
+/* estilo do menu do celulçar*/
+.menu {
+  display: none;
+  background-color: #333;
+  position: absolute;
+  top: 60px;
+  /* Ajuste a posição vertical conforme necessário */
+  right: 20px;
+  /* Ajuste a posição horizontal conforme necessário */
+  z-index: 1;
+}
+
+.menu ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.menu ul li {
+  padding: 10px;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+}
+
+/* responsivel pra mobile */
+
+
+/* Estilos para a barra de navegação */
+.navbar {
+  background-color: #333;
+  overflow: hidden;
+}
+
+.navbar a{
+  
+ /* alinha os textos da nav bar*/
+  font-size: 15px;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+
+/* Estilos para o menu hambúrguer em telas pequenas */
+@media screen and (max-width: 600px) {
+  .navbar a:not(:first-child) {
+    display: none;
+  }
+
+  .navbar a.icon {
+    float: right;
+    display: block;
+  }
+
+  .navbar.responsive a {
+    display: block;
+    float: none;
+  }
+  img{
+    max-width: 100%;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
